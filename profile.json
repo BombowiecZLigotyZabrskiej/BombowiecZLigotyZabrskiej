@@ -1,8 +1,8 @@
 {
   "version": 1,
   "login": "BombowiecZLigotyZabrskiej",
-  "seed": "#C0A8EA",
-  "seedFromAvatar": true,
+  "seed": "#BD9E05",
+  "seedFromAvatar": false,
   "scheme": "tonalSpot",
   "motion": true,
   "iconFill": true,
@@ -17,10 +17,7 @@
     "wave",
     "buttons"
   ],
-  "hidden": [
-    "stats",
-    "streak"
-  ],
+  "hidden": [],
   "hero": {
     "greeting": "Hiii, I'm",
     "name": "",
