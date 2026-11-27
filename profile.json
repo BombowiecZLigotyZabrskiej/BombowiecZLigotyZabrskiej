@@ -52,6 +52,10 @@
       {
         "icon": "palette",
         "label": ":3"
+      },
+      {
+        "icon": "brand:fedora",
+        "label": "Linux User (I use Fedora btw)"
       }
     ]
   },
@@ -119,6 +123,10 @@
       {
         "icon": "brand:discord",
         "url": "https://discord.gg/eRCjjx6Kt"
+      },
+      {
+        "icon": "brand:instagram",
+        "url": "https://instagram.com/bombowiec_z_ligoty_zabrskiej"
       }
     ],
     "variant": "chip",
